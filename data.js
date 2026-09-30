@@ -172,7 +172,7 @@ const courseMetadataByAcronym = {
     SIP: {
         name: 'Sistemas Inteligentes de Pesquisa',
         semester: 2,
-        period: 'P4',
+        period: 'P3',
         limit: 100,
         fenixAcronym: 'RGI',
     },
