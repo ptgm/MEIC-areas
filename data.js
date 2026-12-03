@@ -110,7 +110,7 @@ const courseMetadataByAcronym = {
         name: 'Arquitectura de Software',
         semester: 1,
         period: 'P2',
-        limit: 100,
+        limit: 101,
         fenixAcronym: 'ASof',
     },
     AES: {
@@ -180,7 +180,7 @@ const courseMetadataByAcronym = {
         name: 'Plataformas de Suporte a Ia',
         semester: 1,
         period: 'P1',
-        limit: 167,
+        limit: 168,
         fenixAcronym: 'AGI',
     },
     DDRS: {
